@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@400;500;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+
+:root {
+    --lg-font: 'Kaisei Tokumin' , serif;
+    --sm-font: 'Poppins' , sans-serif;
+    --pink: #e5345b;
+}
+
+
+.text-primary {
+    color: var(--pink) !important;
+}
+
+body {
+    font-family: var(--sm-font);
+}
+.bg-primary {
+    background-color: var(--pink) !important;
+}
+
+.bi {
+    font-size: 20px;
+}
+
+.navbar {
+    box-shadow: 0 3px 9px rgba(0, 0, 0, .1);
+}
+
+.navbar-brand img {
+    width: 40px;
+}
+
+.navbar-brand span {
+    letter-spacing: 2px;
+    font-family: var(--lg-font);
+}
+
+.nav-link:hover {
+    color: var(--pink) !important;
+}
+
+.nav-item {
+    border-bottom: 0.5px solid rgba(0, 0, 0, .05);
+}
+
+@media (min-width: 992px) {
+    .nav-item{
+        border-bottom:none;
+    }
+}
+
+#header {
+    background: url(../images/banner-img-1.jpg) top/cover no-repeat;
+    padding-top: 100px;
+}
+
+.btn:not(.nav-btns button) {
+    padding: 12px 15px;
+    background-color: #fff;
+    border-radius: 12px;
+    text-decoration: none;
+    border: 2px #878787 solid;
+
+}
+.btn:not(.nav-btns button):hover {
+    background-color: var(--pink);
+    color: #fff;
+    border-color: var(--pink);
+}
+
+
+.carousel-inner h1 {
+    font-size: 60px;
+    font-family: var(--lg-font);
+}
+
+.title h2::before {
+    position: absolute;
+    content: '';
+    width: 5px;
+    height: 50px;
+    background-color: var(--pink);
+    top: 50%;
+    left: -30px;
+    transform: translateY(-50%);
+}
+
+.active-btn {
+    background-color: var(--pink) !important;
+    color: #fff !important;
+    border-color: var(--pink) !important;
+}
+
+
+.collection-img span {
+    top: 20px;
+    right: 20px;
+    padding: 7px;
+    border-radius: 50%;
+}
+
+.special-img span {
+    top: 15px;
+    right: 15px;
+
+}
+
+#offers{
+    background: url("../images/offer_img.jpg") center/cover no-repeat;
+}
+
+.special-img:hover img{
+    transform: scale(1.0);
+}
+
+#offers .row {
+    min-height: 60vh;
+}
+
+.offers-content span {
+    font-size: 30px;
+}
+
+.offers-content h2 {
+    font-family: var(--lg-font);
+    font-size: 60px;
+}
+
+#sletter {
+    background-color: #eee;
+}
+
+
+.form-control {
+    border: none;
+    box-shadow: none;
+}
+
+.input-group .btn {
+    border: none !important;
+
+}
+
+.input-group {
+    max-width: 100%;
+    width: 500px;
+}
+
+.footer-link:hover{
+   
+    color: var(--pink) !important;
+}
+
+.footer-link {
+    transition: .2s ease-in-out;
+}
+
+.icons .bi {
+    cursor: pointer;
+    transition: .2s;
+}
+
+.icons .bi:hover {
+    color: var(--pink) !important;
+}
